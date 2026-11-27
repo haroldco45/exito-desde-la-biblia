@@ -1,0 +1,651 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Éxito desde la Biblia | Vibras Positivas HM</title>
+<meta name="description" content="5 claves bíblicas para una vida exitosa: proyecto de vida, cambio, gratitud, perdón y responsabilidad. Un reto nuevo cada día.">
+<meta name="theme-color" content="#0f2a3d">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="icon" type="image/png" href="icon-192.png">
+
+<!-- Vista previa del enlace (WhatsApp, Facebook, X) -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Éxito desde la Biblia — 5 claves para tu vida">
+<meta property="og:description" content="Proyecto de vida, cambio, gratitud, perdón y responsabilidad. Un reto nuevo cada día. Vibras Positivas HM.">
+<meta property="og:image" content="https://images.pexels.com/photos/2810746/pexels-photo-2810746.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="es_CO">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Éxito desde la Biblia — 5 claves para tu vida">
+<meta name="twitter:description" content="Un reto nuevo cada día para crecer con la Palabra.">
+<meta name="twitter:image" content="https://images.pexels.com/photos/2810746/pexels-photo-2810746.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;800&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#0f2a3d; --deep:#081a27; --gold:#e8b04a; --gold2:#f6d27a;
+  --sky:#2f8fd8; --green:#2fb37a; --cream:#fff8ec; --ink:#1d2733; --muted:#5d6b78;
+  --card:#ffffff; --radius:22px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Poppins,system-ui,sans-serif;background:var(--cream);color:var(--ink);line-height:1.6;overflow-x:hidden}
+img{max-width:100%;display:block}
+button{font-family:inherit;cursor:pointer}
+
+/* Barra superior */
+.top{position:fixed;inset:0 0 auto 0;z-index:50;display:flex;align-items:center;justify-content:space-between;
+  padding:12px 18px;background:rgba(8,26,39,.55);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);color:#fff}
+.brand{font-weight:700;font-size:.95rem;letter-spacing:.3px}
+.brand span{color:var(--gold2)}
+.top-actions{display:flex;gap:8px}
+.pill{border:1px solid rgba(255,255,255,.4);background:transparent;color:#fff;border-radius:999px;padding:6px 14px;font-size:.8rem;font-weight:600;transition:.25s}
+.pill:hover,.pill.active{background:var(--gold);border-color:var(--gold);color:var(--deep)}
+
+/* Portada con fotos que se mueven */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;color:#fff;overflow:hidden}
+.hero .slide{position:absolute;inset:0;background-size:cover;background-position:center;opacity:0;transform:scale(1.08);
+  transition:opacity 1.6s ease;animation:kb 14s ease-in-out infinite alternate}
+.hero .slide.on{opacity:1}
+@keyframes kb{from{transform:scale(1.08) translate(0,0)}to{transform:scale(1.2) translate(-2%,-2%)}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,26,39,.15) 0%,rgba(8,26,39,.55) 55%,rgba(8,26,39,.95) 100%)}
+.hero-in{position:relative;z-index:2;padding:110px 22px 46px;max-width:900px;margin:0 auto;width:100%}
+.kicker{display:inline-block;background:var(--gold);color:var(--deep);font-weight:700;font-size:.75rem;letter-spacing:1.5px;text-transform:uppercase;padding:6px 14px;border-radius:999px;margin-bottom:14px;animation:pulse 2.4s infinite}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(232,176,74,.6)}50%{box-shadow:0 0 0 12px rgba(232,176,74,0)}}
+.hero h1{font-family:"Playfair Display",serif;font-size:clamp(2.4rem,8vw,4.6rem);line-height:1.05;margin-bottom:14px}
+.hero h1 em{color:var(--gold2);font-style:normal}
+.hero p{font-size:1.05rem;max-width:620px;opacity:.95}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.btn{border:none;border-radius:999px;padding:14px 24px;font-weight:700;font-size:.95rem;transition:transform .2s, box-shadow .2s;text-decoration:none;display:inline-block}
+.btn:active{transform:scale(.96)}
+.btn-gold{background:linear-gradient(135deg,var(--gold),var(--gold2));color:var(--deep);box-shadow:0 10px 30px rgba(232,176,74,.45)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.5)}
+.btn-green{background:var(--green);color:#fff}
+.btn-navy{background:var(--navy);color:#fff}
+.btn-sm{padding:10px 18px;font-size:.85rem}
+.dots{display:flex;gap:8px;margin-top:26px}
+.dots i{width:28px;height:4px;border-radius:4px;background:rgba(255,255,255,.35);transition:.4s}
+.dots i.on{background:var(--gold);width:46px}
+
+/* Cinta de versículos */
+.ticker{background:var(--navy);color:var(--gold2);overflow:hidden;white-space:nowrap;padding:12px 0;font-weight:600;font-size:.9rem}
+.ticker div{display:inline-block;padding-left:100%;animation:tick 45s linear infinite}
+@keyframes tick{to{transform:translateX(-100%)}}
+
+section{padding:64px 20px}
+.wrap{max-width:1000px;margin:0 auto}
+.sec-title{font-family:"Playfair Display",serif;font-size:clamp(1.8rem,5vw,2.6rem);color:var(--navy);margin-bottom:8px}
+.sec-sub{color:var(--muted);margin-bottom:28px}
+
+/* HOY */
+.hoy{background:linear-gradient(180deg,#fff 0%,var(--cream) 100%)}
+.hoy-card{position:relative;border-radius:var(--radius);overflow:hidden;min-height:420px;color:#fff;display:flex;align-items:flex-end;box-shadow:0 25px 60px rgba(15,42,61,.25)}
+.hoy-card .bg{position:absolute;inset:0;background-size:cover;background-position:center;animation:kb 16s ease-in-out infinite alternate}
+.hoy-card::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,26,39,.1),rgba(8,26,39,.92))}
+.hoy-in{position:relative;z-index:2;padding:28px}
+.hoy-date{font-size:.85rem;color:var(--gold2);font-weight:600}
+.hoy-date::first-letter{text-transform:uppercase}
+.hoy-in h3{font-family:"Playfair Display",serif;font-size:1.9rem;margin:6px 0 10px}
+.hoy-verse{border-left:4px solid var(--gold);padding-left:14px;margin:12px 0;font-style:italic;opacity:.95}
+.hoy-reto{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);border-radius:16px;padding:14px 16px;margin:14px 0}
+.hoy-reto b{color:var(--gold2);display:block;font-size:.78rem;letter-spacing:1px;text-transform:uppercase}
+.hoy-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}
+.streak{display:flex;gap:14px;margin-top:22px;flex-wrap:wrap}
+.stat{flex:1;min-width:140px;background:#fff;border-radius:18px;padding:16px;box-shadow:0 8px 24px rgba(15,42,61,.08)}
+.stat strong{font-size:2rem;color:var(--navy);display:block;line-height:1}
+.stat span{font-size:.82rem;color:var(--muted)}
+
+/* Claves */
+.claves{display:grid;gap:26px}
+.clave{background:var(--card);border-radius:var(--radius);overflow:hidden;box-shadow:0 14px 40px rgba(15,42,61,.1);
+  opacity:0;transform:translateY(40px);transition:opacity .8s, transform .8s}
+.clave.show{opacity:1;transform:none}
+.clave-img{position:relative;height:250px;overflow:hidden}
+.clave-img img{width:100%;height:100%;object-fit:cover;transition:transform 6s ease}
+.clave:hover .clave-img img,.clave.show .clave-img img{transform:scale(1.12)}
+.num{position:absolute;left:18px;bottom:-1px;background:var(--cream);color:var(--navy);font-family:"Playfair Display",serif;font-weight:800;font-size:2.4rem;
+  padding:4px 20px 0;border-radius:18px 18px 0 0}
+.clave-body{padding:22px 22px 26px}
+.clave-body h3{font-family:"Playfair Display",serif;font-size:1.55rem;color:var(--navy);margin-bottom:8px}
+.clave-body .intro{color:var(--muted);margin-bottom:14px}
+.verse{background:var(--cream);border-radius:14px;padding:12px 14px;margin-bottom:10px;border-left:4px solid var(--gold)}
+.verse b{color:var(--navy);display:block;font-size:.9rem}
+.verse small{display:block;color:var(--muted);font-size:.72rem;text-transform:uppercase;letter-spacing:.8px}
+.reto{margin-top:16px;background:linear-gradient(135deg,var(--navy),#16496b);color:#fff;border-radius:16px;padding:16px}
+.reto b{color:var(--gold2);font-size:.78rem;letter-spacing:1px;text-transform:uppercase}
+.check{margin-top:12px;display:flex;gap:10px;flex-wrap:wrap}
+.done{background:var(--green)!important;color:#fff!important}
+
+/* Herramientas */
+.tools{background:var(--navy);color:#fff}
+.tools .sec-title{color:#fff}
+.tools .sec-sub{color:#b9cad8}
+.tabs{display:flex;gap:8px;overflow-x:auto;padding-bottom:8px;margin-bottom:18px;scrollbar-width:none}
+.tab{flex:0 0 auto;border:1px solid rgba(255,255,255,.3);background:transparent;color:#fff;border-radius:999px;padding:10px 18px;font-weight:600;font-size:.88rem;transition:.25s}
+.tab.active{background:var(--gold);color:var(--deep);border-color:var(--gold)}
+.panel{display:none;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:var(--radius);padding:22px;animation:fade .5s}
+.panel.active{display:block}
+@keyframes fade{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.panel h4{font-family:"Playfair Display",serif;font-size:1.4rem;margin-bottom:6px;color:var(--gold2)}
+.panel p.help{color:#c7d6e2;font-size:.9rem;margin-bottom:14px}
+label{display:block;font-size:.85rem;font-weight:600;margin:12px 0 6px;color:#e6eef5}
+input,textarea{width:100%;border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.95);border-radius:12px;padding:12px;font-family:inherit;font-size:.95rem;color:var(--ink)}
+textarea{min-height:84px;resize:vertical}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+.saved{color:var(--gold2);font-size:.85rem;margin-top:10px;min-height:1.2em}
+.history{margin-top:18px;display:grid;gap:10px}
+.history div{background:rgba(255,255,255,.08);border-radius:12px;padding:12px;font-size:.88rem}
+.history b{color:var(--gold2)}
+.resp-item{display:flex;gap:10px;align-items:center;background:rgba(255,255,255,.08);border-radius:12px;padding:10px 12px;margin-top:8px}
+.resp-item input[type=checkbox]{width:22px;height:22px;flex:0 0 22px;accent-color:var(--green)}
+.resp-item span{flex:1}
+.resp-item.ok span{text-decoration:line-through;opacity:.6}
+.resp-item button{background:transparent;border:none;color:#ffb4a8;font-weight:700}
+
+/* Galería */
+.gallery{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.gallery figure{position:relative;border-radius:16px;overflow:hidden;aspect-ratio:1/1}
+.gallery figure:nth-child(1){grid-column:span 2;aspect-ratio:2/1}
+.gallery img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s}
+.gallery figure:hover img{transform:scale(1.1)}
+.gallery figcaption{position:absolute;inset:auto 0 0 0;padding:12px;color:#fff;font-weight:600;font-size:.9rem;background:linear-gradient(0deg,rgba(8,26,39,.85),transparent)}
+
+/* Compartir y pie */
+.share{text-align:center;background:linear-gradient(135deg,var(--gold),var(--gold2))}
+.share .sec-title{color:var(--deep)}
+.share p{color:#3d2f12;margin-bottom:20px}
+footer{background:var(--deep);color:#b9cad8;padding:36px 20px 90px;text-align:center;font-size:.85rem}
+footer strong{color:#fff}
+footer a{color:var(--gold2)}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%) translateY(120px);background:var(--navy);color:#fff;padding:12px 20px;border-radius:999px;font-weight:600;font-size:.9rem;z-index:99;transition:.4s;box-shadow:0 10px 30px rgba(0,0,0,.3)}
+.toast.on{transform:translateX(-50%) translateY(0)}
+.refresh-bar{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:16px;flex-wrap:wrap}
+@media(min-width:760px){
+  .claves{grid-template-columns:1fr 1fr}
+  .clave:nth-child(5){grid-column:span 2}
+  .clave:nth-child(5) .clave-img{height:320px}
+  .gallery{grid-template-columns:repeat(3,1fr)}
+  .gallery figure:nth-child(1){grid-column:span 3;aspect-ratio:3/1}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="brand">Vibras Positivas <span>HM</span></div>
+  <div class="top-actions">
+    <button class="pill active" data-lang="es">ES</button>
+    <button class="pill" data-lang="en">EN</button>
+  </div>
+</header>
+
+<!-- PORTADA -->
+<section class="hero" id="inicio" style="padding:0">
+  <div class="slide on" style="background-image:url('https://images.pexels.com/photos/2810746/pexels-photo-2810746.jpeg?auto=compress&cs=tinysrgb&w=1600')"></div>
+  <div class="slide" style="background-image:url('https://images.pexels.com/photos/6860404/pexels-photo-6860404.jpeg?auto=compress&cs=tinysrgb&w=1600')"></div>
+  <div class="slide" style="background-image:url('https://images.pexels.com/photos/697243/pexels-photo-697243.jpeg?auto=compress&cs=tinysrgb&w=1600')"></div>
+  <div class="slide" style="background-image:url('https://images.pexels.com/photos/691034/pexels-photo-691034.jpeg?auto=compress&cs=tinysrgb&w=1600')"></div>
+  <div class="hero-in">
+    <span class="kicker" data-i18n="kicker">5 claves para tu vida</span>
+    <h1 data-i18n-html="heroTitle">Éxito desde <em>la Biblia</em></h1>
+    <p data-i18n="heroText">La Palabra de Dios trae consejos sencillos y poderosos para salir adelante. Aquí tienes cinco, con un reto práctico para cada día.</p>
+    <div class="hero-cta">
+      <a href="#hoy" class="btn btn-gold" data-i18n="ctaHoy">Ver el reto de hoy</a>
+      <a href="#claves" class="btn btn-ghost" data-i18n="ctaClaves">Las 5 claves</a>
+    </div>
+    <div class="dots"><i class="on"></i><i></i><i></i><i></i></div>
+  </div>
+</section>
+
+<div class="ticker"><div id="ticker"></div></div>
+
+<!-- HOY -->
+<section class="hoy" id="hoy">
+  <div class="wrap">
+    <div class="refresh-bar">
+      <div>
+        <h2 class="sec-title" data-i18n="hoyTitle">Hoy</h2>
+        <p class="sec-sub" style="margin:0" data-i18n="hoySub">Cada día una clave y un reto nuevo. Hora de Colombia.</p>
+      </div>
+      <button class="btn btn-navy btn-sm" id="btnRefresh" data-i18n="refresh">Actualizar</button>
+    </div>
+    <div class="hoy-card">
+      <div class="bg" id="hoyBg"></div>
+      <div class="hoy-in">
+        <div class="hoy-date" id="hoyDate"></div>
+        <h3 id="hoyTitle"></h3>
+        <div class="hoy-verse" id="hoyVerse"></div>
+        <div class="hoy-reto"><b data-i18n="retoDia">Reto del día</b><span id="hoyReto"></span></div>
+        <div class="hoy-actions">
+          <button class="btn btn-gold btn-sm" id="btnHoyDone" data-i18n="cumpli">Lo cumplí hoy</button>
+          <button class="btn btn-ghost btn-sm" id="btnHoyShare" data-i18n="compartirReto">Compartir por WhatsApp</button>
+        </div>
+      </div>
+    </div>
+    <div class="streak">
+      <div class="stat"><strong id="stRacha">0</strong><span data-i18n="racha">días seguidos cumpliendo</span></div>
+      <div class="stat"><strong id="stTotal">0</strong><span data-i18n="total">retos cumplidos en total</span></div>
+      <div class="stat"><strong id="stClaves">0/5</strong><span data-i18n="clavesSemana">claves trabajadas esta semana</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- CLAVES -->
+<section id="claves">
+  <div class="wrap">
+    <h2 class="sec-title" data-i18n="clavesTitle">Las 5 claves</h2>
+    <p class="sec-sub" data-i18n="clavesSub">Cada clave trae sus citas bíblicas explicadas en palabras sencillas. Búscalas en tu Biblia y léelas completas.</p>
+    <div class="claves" id="clavesList"></div>
+  </div>
+</section>
+
+<!-- HERRAMIENTAS -->
+<section class="tools" id="herramientas">
+  <div class="wrap">
+    <h2 class="sec-title" data-i18n="toolsTitle">Ponlo en práctica</h2>
+    <p class="sec-sub" data-i18n="toolsSub">Lo que escribas aquí se guarda solo en tu celular. Nadie más lo ve.</p>
+    <div class="tabs">
+      <button class="tab active" data-tab="p1" data-i18n="t1">Mi proyecto de vida</button>
+      <button class="tab" data-tab="p2" data-i18n="t2">Diario de gratitud</button>
+      <button class="tab" data-tab="p3" data-i18n="t3">Carta de perdón</button>
+      <button class="tab" data-tab="p4" data-i18n="t4">Mis responsabilidades</button>
+    </div>
+
+    <div class="panel active" id="p1">
+      <h4 data-i18n="t1">Mi proyecto de vida</h4>
+      <p class="help" data-i18n="p1help">"Escribe la visión y grábala con claridad" (Habacuc 2:2, en palabras sencillas). Escríbela aquí.</p>
+      <label data-i18n="p1a">¿Quién quiero ser? (mi propósito)</label>
+      <textarea id="pv_proposito"></textarea>
+      <label data-i18n="p1b">Mis metas para este año</label>
+      <textarea id="pv_anio"></textarea>
+      <label data-i18n="p1c">Mis metas a 5 años (familia, fe, trabajo, salud, dinero)</label>
+      <textarea id="pv_cinco"></textarea>
+      <label data-i18n="p1d">El primer paso que daré esta semana</label>
+      <input id="pv_paso">
+      <div class="row">
+        <button class="btn btn-gold btn-sm" id="savePV" data-i18n="guardar">Guardar</button>
+        <button class="btn btn-ghost btn-sm" id="sharePV" data-i18n="enviarme">Enviármelo por WhatsApp</button>
+      </div>
+      <div class="saved" id="pvSaved"></div>
+    </div>
+
+    <div class="panel" id="p2">
+      <h4 data-i18n="t2">Diario de gratitud</h4>
+      <p class="help" data-i18n="p2help">"Den gracias en todo" (1 Tesalonicenses 5:18). Escribe 3 cosas por las que hoy le das gracias a Dios.</p>
+      <label>1</label><input id="g1">
+      <label>2</label><input id="g2">
+      <label>3</label><input id="g3">
+      <div class="row"><button class="btn btn-gold btn-sm" id="saveG" data-i18n="guardarHoy">Guardar el día de hoy</button></div>
+      <div class="saved" id="gSaved"></div>
+      <div class="history" id="gHist"></div>
+    </div>
+
+    <div class="panel" id="p3">
+      <h4 data-i18n="t3">Carta de perdón</h4>
+      <p class="help" data-i18n="p3help">Perdonar no es olvidar ni justificar lo que pasó: es soltar la carga. Escribe una carta a quien te hirió. No tienes que enviarla; es para liberar tu corazón.</p>
+      <label data-i18n="p3a">Para:</label><input id="pf_para">
+      <label data-i18n="p3b">Lo que me dolió:</label><textarea id="pf_dolor"></textarea>
+      <label data-i18n="p3c">Hoy decido perdonarte porque:</label><textarea id="pf_decido"></textarea>
+      <div class="row">
+        <button class="btn btn-gold btn-sm" id="saveP" data-i18n="guardar">Guardar</button>
+        <button class="btn btn-ghost btn-sm" id="burnP" data-i18n="soltar">Soltar y borrar</button>
+      </div>
+      <div class="saved" id="pSaved"></div>
+    </div>
+
+    <div class="panel" id="p4">
+      <h4 data-i18n="t4">Mis responsabilidades</h4>
+      <p class="help" data-i18n="p4help">"El que es fiel en lo poco, también en lo mucho es fiel" (Lucas 16:10, en palabras sencillas). Anota tus compromisos y márcalos cuando los cumplas.</p>
+      <div style="display:flex;gap:8px"><input id="rInput" data-i18n-ph="p4ph" placeholder="Ej.: Pagar la cuota, llamar a mi mamá..."><button class="btn btn-gold btn-sm" id="rAdd" data-i18n="agregar">Agregar</button></div>
+      <div id="rList"></div>
+    </div>
+  </div>
+</section>
+
+<!-- GALERÍA -->
+<section id="galeria">
+  <div class="wrap">
+    <h2 class="sec-title" data-i18n="galTitle">Inspírate</h2>
+    <p class="sec-sub" data-i18n="galSub">Imágenes para recordar cada clave.</p>
+    <div class="gallery" id="gallery"></div>
+  </div>
+</section>
+
+<!-- COMPARTIR -->
+<section class="share">
+  <div class="wrap">
+    <h2 class="sec-title" data-i18n="shareTitle">Compártela con quien más quieres</h2>
+    <p data-i18n="shareText">Un consejo a tiempo puede cambiar una vida.</p>
+    <button class="btn btn-navy" id="btnShareApp" data-i18n="shareBtn">Compartir la app por WhatsApp</button>
+  </div>
+</section>
+
+<footer>
+  <p><strong>Vibras Positivas HM</strong> — <span data-i18n="footer1">apps que ayudan a las personas y a los negocios.</span></p>
+  <p data-i18n="footer2">¿Quieres una app para tu negocio, tu iglesia o tu familia?</p>
+  <p><a href="https://wa.me/573117700431" target="_blank" rel="noopener">WhatsApp 311 770 0431</a> · Caucasia, Antioquia</p>
+  <p style="margin-top:14px;font-size:.75rem;opacity:.7" data-i18n="footer3">Citas bíblicas resumidas en palabras sencillas; léelas completas en tu Biblia. Fotos: Pexels.</p>
+</footer>
+
+<div class="toast" id="toast"></div>
+
+<script>
+/* ---------- Fotos (Pexels) ---------- */
+const PX = (id,w=1200)=>`https://images.pexels.com/photos/${id}/pexels-photo-${id}.jpeg?auto=compress&cs=tinysrgb&w=${w}`;
+
+/* ---------- Contenido ---------- */
+const CLAVES = [
+ { img:7054514,
+   es:{t:"Ten siempre un proyecto de vida",
+       i:"Dios es un Dios de propósito. Quien sabe para dónde va, se levanta con ganas, organiza su tiempo y no se deja llevar por cualquier viento.",
+       v:[["Habacuc 2:2","Escribe la visión y déjala clara, para que quien la lea pueda correr con ella."],
+          ["Lucas 14:28","Quien va a construir una torre primero se sienta a calcular si le alcanza para terminarla."],
+          ["Proverbios 16:3","Pon tus obras en manos del Señor y tus planes se van a afirmar."]],
+       r:"Escribe hoy, en papel o en esta app, una meta para este año y el primer paso que vas a dar esta semana."},
+   en:{t:"Always have a life plan",
+       i:"God is a God of purpose. Those who know where they are going wake up motivated, organize their time and are not carried away by every wind.",
+       v:[["Habakkuk 2:2","Write the vision and make it plain, so whoever reads it can run with it."],
+          ["Luke 14:28","Whoever builds a tower first sits down to count the cost and see if they can finish it."],
+          ["Proverbs 16:3","Commit your work to the Lord and your plans will be established."]],
+       r:"Today, write down one goal for this year and the first step you will take this week."}},
+ { img:189559,
+   es:{t:"Está dispuesto al cambio",
+       i:"Como la oruga que se vuelve mariposa, Dios nos invita a dejar lo viejo. Cambiar da miedo, pero quedarse igual cuesta más.",
+       v:[["Romanos 12:2","No te acomodes a este mundo; transfórmate renovando tu manera de pensar."],
+          ["Isaías 43:19","Dios dice que está haciendo algo nuevo, y que ya está brotando."],
+          ["2 Corintios 5:17","Quien está en Cristo es una nueva criatura: lo viejo pasó."]],
+       r:"Escoge un hábito que te está frenando y cámbialo por uno bueno durante los próximos 7 días."},
+   en:{t:"Be open to change",
+       i:"Like the caterpillar that becomes a butterfly, God invites us to leave the old behind. Change is scary, but staying the same costs more.",
+       v:[["Romans 12:2","Do not conform to this world; be transformed by renewing your mind."],
+          ["Isaiah 43:19","God says He is doing a new thing, and it is already springing up."],
+          ["2 Corinthians 5:17","Whoever is in Christ is a new creation: the old has gone."]],
+       r:"Pick one habit that is holding you back and replace it with a good one for the next 7 days."}},
+ { img:5199796,
+   es:{t:"Aprende a ser agradecido",
+       i:"La gratitud cambia la forma en que vemos la vida. El agradecido ve bendiciones donde otros solo ven problemas.",
+       v:[["1 Tesalonicenses 5:18","Den gracias en todo, porque esa es la voluntad de Dios para ustedes."],
+          ["Lucas 17:11-19","Jesús sana a diez leprosos y solo uno vuelve a darle las gracias; a ese le dice que su fe lo ha salvado."],
+          ["Salmo 100:4","Entren por sus puertas con acción de gracias."]],
+       r:"Dale las gracias hoy, en persona o por mensaje, a alguien que te haya ayudado en la vida."},
+   en:{t:"Learn to be grateful",
+       i:"Gratitude changes how we see life. A grateful person sees blessings where others only see problems.",
+       v:[["1 Thessalonians 5:18","Give thanks in all circumstances, for this is God's will for you."],
+          ["Luke 17:11-19","Jesus heals ten lepers and only one comes back to thank Him; to him He says his faith has saved him."],
+          ["Psalm 100:4","Enter His gates with thanksgiving."]],
+       r:"Today, thank someone who has helped you in life, in person or by message."}},
+ { img:697243,
+   es:{t:"Aprende a perdonar",
+       i:"El rencor es una carga pesada que no deja avanzar. Perdonar no es olvidar ni justificar: es soltar y dejar que Dios haga justicia.",
+       v:[["Mateo 18:21-22","Hay que perdonar no siete veces, sino setenta veces siete."],
+          ["Colosenses 3:13","Perdónense unos a otros como el Señor los perdonó a ustedes."],
+          ["Efesios 4:32","Sean bondadosos y compasivos, perdonándose mutuamente."]],
+       r:"Piensa en una persona a la que te cuesta perdonar y ora hoy por ella. Si puedes, escribe tu carta de perdón."},
+   en:{t:"Learn to forgive",
+       i:"Resentment is a heavy load that won't let you move forward. Forgiving is not forgetting or excusing: it is letting go and letting God bring justice.",
+       v:[["Matthew 18:21-22","Forgive not seven times, but seventy times seven."],
+          ["Colossians 3:13","Forgive one another as the Lord forgave you."],
+          ["Ephesians 4:32","Be kind and compassionate, forgiving each other."]],
+       r:"Think of someone you find hard to forgive and pray for them today. If you can, write your forgiveness letter."}},
+ { img:691034,
+   es:{t:"Asume tus responsabilidades",
+       i:"El éxito no llega por suerte. Llega al que cumple, al que da la cara y al que hace producir lo que Dios le dio.",
+       v:[["Gálatas 6:5","Cada uno cargará con su propia carga."],
+          ["Lucas 16:10","El que es fiel en lo poco también es fiel en lo mucho."],
+          ["Mateo 25:14-30","En la parábola de los talentos se premia al que hizo producir lo que recibió, no al que lo enterró por miedo."],
+          ["Colosenses 3:23","Todo lo que hagan, háganlo de corazón, como para el Señor."]],
+       r:"Cumple hoy ese pendiente que llevas días aplazando. Sin excusas."},
+   en:{t:"Take responsibility",
+       i:"Success does not come by luck. It comes to those who keep their word, face things and make what God gave them grow.",
+       v:[["Galatians 6:5","Each one shall carry their own load."],
+          ["Luke 16:10","Whoever is faithful in little is also faithful in much."],
+          ["Matthew 25:14-30","In the parable of the talents, the one rewarded is who made what he received grow, not who buried it out of fear."],
+          ["Colossians 3:23","Whatever you do, do it from the heart, as for the Lord."]],
+       r:"Today, finish that task you have been putting off for days. No excuses."}}
+];
+
+/* Retos extra para que cada día sea distinto */
+const RETOS = {
+ es:[
+  ["Lee completo un capítulo de Proverbios: el del número del día de hoy.",0],
+  ["Ordena tu agenda de mañana antes de dormir.",0],
+  ["Pregúntale a alguien de confianza qué debes mejorar, y escucha sin defenderte.",1],
+  ["Haz algo distinto hoy: aprende una cosa nueva de tu trabajo.",1],
+  ["Escribe 3 cosas por las que le das gracias a Dios hoy.",2],
+  ["No te quejes en todo el día. Cada vez que quieras quejarte, da gracias.",2],
+  ["Pide perdón a alguien a quien hayas ofendido.",3],
+  ["Suelta un rencor viejo: ora por esa persona por su nombre.",3],
+  ["Llega puntual a todo lo de hoy.",4],
+  ["Revisa tus cuentas y paga o organiza una deuda pendiente.",4]
+ ],
+ en:[
+  ["Read a full chapter of Proverbs: the one matching today's date.",0],
+  ["Plan tomorrow's schedule before going to bed.",0],
+  ["Ask someone you trust what you should improve, and listen without defending yourself.",1],
+  ["Do something different today: learn one new thing at work.",1],
+  ["Write 3 things you thank God for today.",2],
+  ["Don't complain all day. Every time you want to complain, give thanks.",2],
+  ["Ask forgiveness from someone you have offended.",3],
+  ["Let go of an old grudge: pray for that person by name.",3],
+  ["Be on time for everything today.",4],
+  ["Review your finances and pay or organize a pending debt.",4]
+ ]
+};
+
+const T = {
+ es:{kicker:"5 claves para tu vida",heroTitle:"Éxito desde <em>la Biblia</em>",
+  heroText:"La Palabra de Dios trae consejos sencillos y poderosos para salir adelante. Aquí tienes cinco, con un reto práctico para cada día.",
+  ctaHoy:"Ver el reto de hoy",ctaClaves:"Las 5 claves",hoyTitle:"Hoy",hoySub:"Cada día una clave y un reto nuevo. Hora de Colombia.",
+  refresh:"Actualizar",retoDia:"Reto del día",cumpli:"Lo cumplí hoy",cumplido:"Cumplido hoy",compartirReto:"Compartir por WhatsApp",
+  racha:"días seguidos cumpliendo",total:"retos cumplidos en total",clavesSemana:"claves trabajadas esta semana",
+  clavesTitle:"Las 5 claves",clavesSub:"Cada clave trae sus citas bíblicas explicadas en palabras sencillas. Búscalas en tu Biblia y léelas completas.",
+  enPalabras:"En palabras sencillas",retoClave:"Reto práctico",trabaje:"Trabajé esta clave hoy",trabajada:"Trabajada hoy",compartir:"Compartir",
+  toolsTitle:"Ponlo en práctica",toolsSub:"Lo que escribas aquí se guarda solo en tu celular. Nadie más lo ve.",
+  t1:"Mi proyecto de vida",t2:"Diario de gratitud",t3:"Carta de perdón",t4:"Mis responsabilidades",
+  p1help:"\"Escribe la visión y grábala con claridad\" (Habacuc 2:2, en palabras sencillas). Escríbela aquí.",
+  p1a:"¿Quién quiero ser? (mi propósito)",p1b:"Mis metas para este año",p1c:"Mis metas a 5 años (familia, fe, trabajo, salud, dinero)",p1d:"El primer paso que daré esta semana",
+  guardar:"Guardar",enviarme:"Enviármelo por WhatsApp",guardarHoy:"Guardar el día de hoy",
+  p2help:"\"Den gracias en todo\" (1 Tesalonicenses 5:18). Escribe 3 cosas por las que hoy le das gracias a Dios.",
+  p3help:"Perdonar no es olvidar ni justificar lo que pasó: es soltar la carga. Escribe una carta a quien te hirió. No tienes que enviarla; es para liberar tu corazón.",
+  p3a:"Para:",p3b:"Lo que me dolió:",p3c:"Hoy decido perdonarte porque:",soltar:"Soltar y borrar",
+  p4help:"\"El que es fiel en lo poco, también en lo mucho es fiel\" (Lucas 16:10, en palabras sencillas). Anota tus compromisos y márcalos cuando los cumplas.",
+  p4ph:"Ej.: Pagar la cuota, llamar a mi mamá...",agregar:"Agregar",
+  galTitle:"Inspírate",galSub:"Imágenes para recordar cada clave.",
+  shareTitle:"Compártela con quien más quieres",shareText:"Un consejo a tiempo puede cambiar una vida.",shareBtn:"Compartir la app por WhatsApp",
+  footer1:"apps que ayudan a las personas y a los negocios.",footer2:"¿Quieres una app para tu negocio, tu iglesia o tu familia?",
+  footer3:"Citas bíblicas resumidas en palabras sencillas; léelas completas en tu Biblia. Fotos: Pexels.",
+  okSaved:"Guardado en tu celular",okDone:"¡Bien hecho! Sigue así",okBurn:"Lo soltaste. Dios hace el resto.",updated:"Actualizado",
+  claveDe:"Clave del día",lastUpd:"Última actualización",
+  shareMsg:"Mira esta app: 5 claves bíblicas para ser exitoso, con un reto nuevo cada día."},
+ en:{kicker:"5 keys for your life",heroTitle:"Success from <em>the Bible</em>",
+  heroText:"God's Word offers simple, powerful advice to get ahead. Here are five, with a practical challenge for every day.",
+  ctaHoy:"See today's challenge",ctaClaves:"The 5 keys",hoyTitle:"Today",hoySub:"A new key and a new challenge every day. Colombia time.",
+  refresh:"Refresh",retoDia:"Today's challenge",cumpli:"I did it today",cumplido:"Done today",compartirReto:"Share on WhatsApp",
+  racha:"days in a row",total:"challenges completed",clavesSemana:"keys practiced this week",
+  clavesTitle:"The 5 keys",clavesSub:"Each key comes with Bible passages explained in simple words. Look them up in your Bible and read them in full.",
+  enPalabras:"In simple words",retoClave:"Practical challenge",trabaje:"I practiced this key today",trabajada:"Practiced today",compartir:"Share",
+  toolsTitle:"Put it into practice",toolsSub:"Everything you write here is saved only on your phone. Nobody else can see it.",
+  t1:"My life plan",t2:"Gratitude journal",t3:"Forgiveness letter",t4:"My responsibilities",
+  p1help:"\"Write the vision and make it plain\" (Habakkuk 2:2, in simple words). Write it here.",
+  p1a:"Who do I want to be? (my purpose)",p1b:"My goals for this year",p1c:"My 5-year goals (family, faith, work, health, money)",p1d:"The first step I'll take this week",
+  guardar:"Save",enviarme:"Send it to myself on WhatsApp",guardarHoy:"Save today",
+  p2help:"\"Give thanks in all circumstances\" (1 Thessalonians 5:18). Write 3 things you thank God for today.",
+  p3help:"Forgiving is not forgetting or excusing what happened: it is letting go of the weight. Write a letter to whoever hurt you. You don't have to send it; it is to free your heart.",
+  p3a:"To:",p3b:"What hurt me:",p3c:"Today I choose to forgive you because:",soltar:"Let go and delete",
+  p4help:"\"Whoever is faithful in little is faithful in much\" (Luke 16:10, in simple words). Write your commitments and check them off when done.",
+  p4ph:"E.g.: Pay the bill, call my mom...",agregar:"Add",
+  galTitle:"Get inspired",galSub:"Images to remember each key.",
+  shareTitle:"Share it with someone you love",shareText:"Timely advice can change a life.",shareBtn:"Share the app on WhatsApp",
+  footer1:"apps that help people and businesses.",footer2:"Want an app for your business, church or family?",
+  footer3:"Bible passages summarized in simple words; read them in full in your Bible. Photos: Pexels.",
+  okSaved:"Saved on your phone",okDone:"Well done! Keep going",okBurn:"You let it go. God does the rest.",updated:"Updated",
+  claveDe:"Key of the day",lastUpd:"Last updated",
+  shareMsg:"Check out this app: 5 Bible keys to success, with a new challenge every day."}
+};
+
+/* ---------- Utilidades ---------- */
+let lang = load("lang","es");
+const $ = s=>document.querySelector(s);
+function load(k,d){try{const v=localStorage.getItem("exb_"+k);return v===null?d:JSON.parse(v)}catch(e){return d}}
+function save(k,v){try{localStorage.setItem("exb_"+k,JSON.stringify(v))}catch(e){}}
+function toast(m){const t=$("#toast");t.textContent=m;t.classList.add("on");clearTimeout(t._h);t._h=setTimeout(()=>t.classList.remove("on"),2200)}
+function esc(s){return String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]))}
+/* Fecha real de Colombia (America/Bogota) */
+function bogotaKey(d=new Date()){return new Intl.DateTimeFormat("en-CA",{timeZone:"America/Bogota",year:"numeric",month:"2-digit",day:"2-digit"}).format(d)}
+function bogotaLong(){return new Intl.DateTimeFormat(lang==="es"?"es-CO":"en-US",{timeZone:"America/Bogota",weekday:"long",day:"numeric",month:"long",year:"numeric"}).format(new Date())}
+function bogotaTime(){return new Intl.DateTimeFormat(lang==="es"?"es-CO":"en-US",{timeZone:"America/Bogota",hour:"numeric",minute:"2-digit"}).format(new Date())}
+function dayNumber(){const [y,m,d]=bogotaKey().split("-").map(Number);return Math.floor(Date.UTC(y,m-1,d)/864e5)}
+function weekKeys(){const out=[];const base=Date.now();for(let i=0;i<7;i++)out.push(bogotaKey(new Date(base-i*864e5)));return out}
+function wa(text){window.open("https://wa.me/?text="+encodeURIComponent(text),"_blank")}
+const appURL = location.origin+location.pathname;
+
+/* ---------- Idioma ---------- */
+function applyLang(){
+  document.documentElement.lang=lang;
+  document.querySelectorAll("[data-lang]").forEach(b=>b.classList.toggle("active",b.dataset.lang===lang));
+  document.querySelectorAll("[data-i18n]").forEach(el=>{const k=el.dataset.i18n;if(T[lang][k])el.textContent=T[lang][k]});
+  document.querySelectorAll("[data-i18n-html]").forEach(el=>{el.innerHTML=T[lang][el.dataset.i18nHtml]});
+  document.querySelectorAll("[data-i18n-ph]").forEach(el=>{el.placeholder=T[lang][el.dataset.i18nPh]});
+  renderTicker();renderClaves();renderHoy();renderGallery();renderGHist();renderResp();
+}
+document.querySelectorAll("[data-lang]").forEach(b=>b.onclick=()=>{lang=b.dataset.lang;save("lang",lang);applyLang()});
+
+/* ---------- Portada: fotos rotando ---------- */
+(function(){const s=[...document.querySelectorAll(".hero .slide")],d=[...document.querySelectorAll(".dots i")];let i=0;
+ setInterval(()=>{s[i].classList.remove("on");d[i].classList.remove("on");i=(i+1)%s.length;s[i].classList.add("on");d[i].classList.add("on")},5000)})();
+
+function renderTicker(){
+  const items=CLAVES.flatMap(c=>c[lang].v.map(v=>`${v[0]}: ${v[1]}`));
+  $("#ticker").textContent=items.join("   ·   ");
+}
+
+/* ---------- Registro de cumplimiento ---------- */
+function doneMap(){return load("done",{})}          // {fecha:true}
+function clavesMap(){return load("claves",{})}      // {fecha:[indices]}
+function racha(){const m=doneMap();let n=0;let t=Date.now();
+  if(!m[bogotaKey(new Date(t))])t-=864e5;
+  while(m[bogotaKey(new Date(t))]){n++;t-=864e5}return n}
+function renderStats(){
+  $("#stRacha").textContent=racha();
+  $("#stTotal").textContent=Object.keys(doneMap()).length;
+  const cm=clavesMap();const set=new Set();weekKeys().forEach(k=>(cm[k]||[]).forEach(i=>set.add(i)));
+  $("#stClaves").textContent=set.size+"/5";
+}
+
+/* ---------- HOY ---------- */
+function todayPick(){
+  const n=dayNumber();
+  const ci=n%5;           // clave del día
+  const c=CLAVES[ci];
+  const v=c[lang].v[Math.floor(n/5)%c[lang].v.length];
+  // Reto que corresponde a la clave del día (rota entre el reto de la clave y los extra)
+  const opciones=[c[lang].r,...RETOS[lang].filter(r=>r[1]===ci).map(r=>r[0])];
+  const retoTxt=opciones[Math.floor(n/5)%opciones.length];
+  return {ci,c,v,retoTxt};
+}
+function renderHoy(){
+  const p=todayPick();
+  $("#hoyBg").style.backgroundImage=`url('${PX(p.c.img,1400)}')`;
+  $("#hoyDate").textContent=bogotaLong()+" · "+T[lang].claveDe+" "+(p.ci+1);
+  $("#hoyTitle").textContent=p.c[lang].t;
+  $("#hoyVerse").innerHTML=`<b>${esc(p.v[0])}</b> — ${esc(p.v[1])}`;
+  $("#hoyReto").textContent=p.retoTxt;
+  const done=doneMap()[bogotaKey()];
+  const b=$("#btnHoyDone");b.textContent=done?T[lang].cumplido:T[lang].cumpli;b.classList.toggle("done",!!done);
+  renderStats();
+}
+$("#btnHoyDone").onclick=()=>{
+  const m=doneMap(),k=bogotaKey();
+  if(m[k]){delete m[k]}else{m[k]=true;toast(T[lang].okDone);markClave(todayPick().ci,true)}
+  save("done",m);renderHoy();renderClaves();
+};
+$("#btnHoyShare").onclick=()=>{const p=todayPick();
+  wa(`${p.c[lang].t}\n\n${p.v[0]}: ${p.v[1]}\n\n${T[lang].retoDia}: ${p.retoTxt}\n\n${appURL}`)};
+$("#btnRefresh").onclick=()=>{renderHoy();renderStats();toast(T[lang].updated+" · "+bogotaTime());
+  if(navigator.serviceWorker&&navigator.serviceWorker.controller){navigator.serviceWorker.getRegistration().then(r=>r&&r.update())}};
+// Se actualiza solo cada vez que entras o vuelves a la app
+document.addEventListener("visibilitychange",()=>{if(!document.hidden)renderHoy()});
+
+/* ---------- Claves ---------- */
+function markClave(i,on){const cm=clavesMap(),k=bogotaKey();const a=new Set(cm[k]||[]);on?a.add(i):a.delete(i);cm[k]=[...a];save("claves",cm)}
+function renderClaves(){
+  const today=new Set(clavesMap()[bogotaKey()]||[]);
+  $("#clavesList").innerHTML=CLAVES.map((c,i)=>{const x=c[lang];return `
+  <article class="clave show">
+    <div class="clave-img"><img loading="lazy" src="${PX(c.img,1000)}" alt="${esc(x.t)}"><div class="num">${i+1}</div></div>
+    <div class="clave-body">
+      <h3>${esc(x.t)}</h3>
+      <p class="intro">${esc(x.i)}</p>
+      ${x.v.map(v=>`<div class="verse"><small>${T[lang].enPalabras}</small><b>${esc(v[0])}</b>${esc(v[1])}</div>`).join("")}
+      <div class="reto"><b>${T[lang].retoClave}</b><div>${esc(x.r)}</div></div>
+      <div class="check">
+        <button class="btn btn-sm ${today.has(i)?"done":"btn-gold"}" data-clave="${i}">${today.has(i)?T[lang].trabajada:T[lang].trabaje}</button>
+        <button class="btn btn-sm btn-navy" data-share="${i}">${T[lang].compartir}</button>
+      </div>
+    </div>
+  </article>`}).join("");
+  document.querySelectorAll("[data-clave]").forEach(b=>b.onclick=()=>{const i=+b.dataset.clave;const on=!today.has(i);markClave(i,on);if(on)toast(T[lang].okDone);renderClaves();renderStats()});
+  document.querySelectorAll("[data-share]").forEach(b=>b.onclick=()=>{const x=CLAVES[+b.dataset.share][lang];
+    wa(`${x.t}\n\n${x.v.map(v=>v[0]+": "+v[1]).join("\n")}\n\n${T[lang].retoClave}: ${x.r}\n\n${appURL}`)});
+  // Animación al aparecer
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("show");io.unobserve(e.target)}}),{threshold:.15});
+  document.querySelectorAll(".clave").forEach(el=>{el.classList.remove("show");io.observe(el)});
+}
+
+/* ---------- Herramientas ---------- */
+document.querySelectorAll(".tab").forEach(t=>t.onclick=()=>{
+  document.querySelectorAll(".tab").forEach(x=>x.classList.remove("active"));
+  document.querySelectorAll(".panel").forEach(x=>x.classList.remove("active"));
+  t.classList.add("active");$("#"+t.dataset.tab).classList.add("active")});
+
+const PVF=["pv_proposito","pv_anio","pv_cinco","pv_paso"];
+const pv=load("pv",{});PVF.forEach(f=>$("#"+f).value=pv[f]||"");
+$("#savePV").onclick=()=>{const o={};PVF.forEach(f=>o[f]=$("#"+f).value.trim());o.fecha=bogotaKey();save("pv",o);
+  $("#pvSaved").textContent=T[lang].okSaved+" · "+bogotaLong();toast(T[lang].okSaved);markClave(0,true);renderStats();renderClaves()};
+$("#sharePV").onclick=()=>{const L=T[lang];wa(`${L.t1}\n\n${L.p1a}\n${$("#pv_proposito").value}\n\n${L.p1b}\n${$("#pv_anio").value}\n\n${L.p1c}\n${$("#pv_cinco").value}\n\n${L.p1d}\n${$("#pv_paso").value}`)};
+
+function gMap(){return load("grat",{})}
+(function(){const g=gMap()[bogotaKey()]||[];["g1","g2","g3"].forEach((id,i)=>$("#"+id).value=g[i]||"")})();
+$("#saveG").onclick=()=>{const g=gMap();g[bogotaKey()]=["g1","g2","g3"].map(id=>$("#"+id).value.trim());save("grat",g);
+  $("#gSaved").textContent=T[lang].okSaved;toast(T[lang].okSaved);markClave(2,true);renderGHist();renderStats();renderClaves()};
+function renderGHist(){const g=gMap();const keys=Object.keys(g).sort().reverse().slice(0,10);
+  $("#gHist").innerHTML=keys.map(k=>{const [y,m,d]=k.split("-").map(Number);
+    const f=new Intl.DateTimeFormat(lang==="es"?"es-CO":"en-US",{timeZone:"UTC",weekday:"short",day:"numeric",month:"short"}).format(new Date(Date.UTC(y,m-1,d)));
+    return `<div><b>${f}</b><br>${g[k].filter(Boolean).map(esc).join(" · ")}</div>`}).join("")}
+
+const PF=["pf_para","pf_dolor","pf_decido"];const pf=load("pf",{});PF.forEach(f=>$("#"+f).value=pf[f]||"");
+$("#saveP").onclick=()=>{const o={};PF.forEach(f=>o[f]=$("#"+f).value);save("pf",o);$("#pSaved").textContent=T[lang].okSaved;toast(T[lang].okSaved);markClave(3,true);renderStats();renderClaves()};
+$("#burnP").onclick=()=>{PF.forEach(f=>$("#"+f).value="");save("pf",{});$("#pSaved").textContent=T[lang].okBurn;toast(T[lang].okBurn);markClave(3,true);renderStats();renderClaves()};
+
+function rList(){return load("resp",[])}
+function renderResp(){const l=rList();
+  $("#rList").innerHTML=l.map((r,i)=>`<div class="resp-item ${r.ok?"ok":""}"><input type="checkbox" data-r="${i}" ${r.ok?"checked":""}><span>${esc(r.t)}</span><button data-del="${i}">x</button></div>`).join("");
+  document.querySelectorAll("[data-r]").forEach(c=>c.onchange=()=>{const l=rList();l[+c.dataset.r].ok=c.checked;save("resp",l);if(c.checked){toast(T[lang].okDone);markClave(4,true);renderStats();renderClaves()}renderResp()});
+  document.querySelectorAll("[data-del]").forEach(b=>b.onclick=()=>{const l=rList();l.splice(+b.dataset.del,1);save("resp",l);renderResp()});
+}
+$("#rAdd").onclick=()=>{const v=$("#rInput").value.trim();if(!v)return;const l=rList();l.push({t:v,ok:false});save("resp",l);$("#rInput").value="";renderResp()};
+$("#rInput").addEventListener("keydown",e=>{if(e.key==="Enter")$("#rAdd").click()});
+
+/* ---------- Galería ---------- */
+function renderGallery(){
+  const extra=[{img:2810746,t:lang==="es"?"Mira lejos: Dios tiene planes de bien para ti":"Look ahead: God has good plans for you"},
+               {img:6860404,t:lang==="es"?"La Palabra, tu mapa":"The Word, your map"}];
+  const items=[extra[0],...CLAVES.map(c=>({img:c.img,t:c[lang].t})),extra[1]];
+  $("#gallery").innerHTML=items.map(x=>`<figure><img loading="lazy" src="${PX(x.img,900)}" alt="${esc(x.t)}"><figcaption>${esc(x.t)}</figcaption></figure>`).join("");
+}
+
+$("#btnShareApp").onclick=()=>wa(T[lang].shareMsg+"\n"+appURL);
+
+applyLang();
+
+/* ---------- PWA ---------- */
+if("serviceWorker" in navigator){window.addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>{}))}
+</script>
+</body>
+</html>

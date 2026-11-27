@@ -1,0 +1,26 @@
+name: Traer fotos
+on:
+  push:
+    paths: [".github/workflows/fotos.yml"]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  fotos:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Descargar fotos de Pexels
+        run: |
+          mkdir -p fotos
+          for id in 2810746 6860404 697243 691034 7054514 189559 5199796 8275631 935944; do
+            curl -sL -o fotos/$id.jpg "https://images.pexels.com/photos/$id/pexels-photo-$id.jpeg?auto=compress&cs=tinysrgb&w=1600"
+          done
+          ls -la fotos
+      - name: Guardar en el repo
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add fotos
+          git commit -m "Fotos de Pexels para flyer y video" || echo "sin cambios"
+          git push
